@@ -1,13 +1,13 @@
 nom_club = "FC KAARIS MENDE"
 
-pays_requis = ["RDC", "RD.CONGO", "REPUBLIQUE DEMOCRATIQUE DU CONGO"]
+pays_requis = ["RDC", "RD.CONGO", "REPUBLIQUE DEMOCRATIQUE DU CONGO", "DRC"]
 ville_requise = "KINSHASA"
 
 nombre_candidats = 0
 nombre_a_recruter = 4
 sont_retenus = []
 
-while nombre_candidats < nombre_a_recruter:
+while len(sont_retenus) < nombre_a_recruter:
 
     print(f"\n--- CANDIDAT NUMERO {nombre_candidats + 1} ---")
 
@@ -19,12 +19,13 @@ while nombre_candidats < nombre_a_recruter:
 
     if taille >= 1.80 and 18 <= age <= 25 and pays in pays_requis and ville == ville_requise:
 
-        print(f"\nLe club {nom_club} souhaite la bienvenue aux nouveaux recrues !")
+        print(f"\nLe club {nom_club} souhaite la bienvenue aux nouveaux joueurs !")
 
         sont_retenus.append(nom_candidat_joueur)
+        print("---------------------------------------------------------------------------------------")
 
     else:
-        print("\nDésolé, ce candidat ne remplit pas les critères de recrutement.")
+        print("\nDésolé, ce candidat ne remplit pas tous les critères de recrutement.")
 
     nombre_candidats += 1
 
@@ -39,3 +40,5 @@ else:
 
 print(f"\nNombre de candidats examinés : {nombre_candidats}")
 print(f"Nombre de joueurs retenus : {len(sont_retenus)}")
+
+print("------------------------------------------------------------------------------------------------")

@@ -1,13 +1,8 @@
 nombre = int(input("Entrez un nombre :"))
-combien = int(input("combien de tour :"))
+combien = int(input("Combien de tours :"))
 resultat = []
-
-for tour in range(1, combien + 1) :
-    total = nombre * tour
+for i in range(1, combien + 1):
+    total = nombre * i
     resultat.append(total)
-
-    print(f"TOUR {tour} multiplier par {nombre} est : {total}")
-
-print(f"voici ma liste {resultat}")
-
-print("------------------------------------------------------")
+    print(f"Lour {i} multiplier par {nombre} est : {total}")
+print(f"VOICI MA LISTE {resultat}")

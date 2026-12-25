@@ -1,2 +1,2 @@
-for i in range(1,6):
-    print(f"Tour numero {i}")
+for k in range(1,9):
+    print(f"TOUR NUMERO {k}")

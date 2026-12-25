@@ -8,7 +8,7 @@ for k in range (4):
     total_general = []
 
     while vehicule < nb_vehicules :
-        vehicule = vehicule + 1
+        vehicule += 1
         total = nb_courses_par_mois * apport_par_vehicule_par_course 
         total_flotte = total_flotte + total
         total_general.append(total_flotte)
